@@ -1,6 +1,6 @@
 ---
 <p align="center">
-  <strong># RankAdmet</strong>
+  # RankAdmet
   <br>
-  <a href="https://github.com/seu-usuario/seu-repositorio/issues">Reportar um Bug</a> | Criado por <a href="https://github.com/seu-usuario">Seu Nome/Laboratório</a>
+  <a href="https://github.com/seu-usuario/seu-repositorio/issues">Reportar um Bug</a> | Criado por Lambda</a>
 </p>
